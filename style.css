@@ -1,0 +1,56 @@
+/* selecione todas as tags do documento html */
+*{
+    /* altera o espaçamento interno de uma tag */
+    padding: 0;
+    /* altera o espaçamento externo de uma tag */
+    margin: 0;
+    /* altera a familia da fonte */
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    /* altera a cor do fundo do elemento */
+    background-color: aqua;
+    padding: 30px;
+}
+ /* título */
+h1{
+    /* altera o tamanho da fonte */
+    font-size: 16px;
+    /* aumenta o espaçamento em relação ao topo */
+    margin-top: 7px;
+}
+/* lista */
+ul{
+    /* retira os estilos da lista */
+    list-style: none;
+    display: flex;   
+}
+/* itens da lista */
+li{
+    /* o padding altera o espaçamento interno da tag */
+    padding: 10px;
+}
+/* links externos */
+a{
+    /* retira o sublinhado do texto */
+    text-decoration: none;
+    /* altera a cor da fonte */
+    color: black;
+}
+/* área da navegação */
+#navegacao{
+    display: flex;
+    /* alinha o conteudo com um espaçamento igual */
+    justify-content: space-between;
+}
+li{
+    transition: linear 1s;
+}
+li:hover{
+    background-color: rgb(0, 225, 255);
+    /* border radius altera a curvatura da borda */
+    border-radius: 10px;
+    /* adicione uma transição */
+    transition: linear 1s;
+}
+
